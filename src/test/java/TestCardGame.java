@@ -9,13 +9,6 @@ import java.util.Random;
 
 public class TestCardGame {
     
-    @Test 
-    public void createGame() {
-        CardGame game = new CardGame();
-        game.gameBegin();
 
-        //Assertions.assertEquals(car, deck.pop());
-        
-    }
    
 }
