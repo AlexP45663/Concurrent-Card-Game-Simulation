@@ -1,0 +1,99 @@
+package org.main;
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+import java.util.Scanner;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+public class CardGame extends Thread{
+    final private AtomicBoolean won = new AtomicBoolean(false);
+    public CardGame(){
+
+    }
+    /**
+     * Distributes the cards at the start of the game
+     * @param n number of players
+     * @param cards array of all the cards in the cards set
+     * @param players array of players
+     * @param decks array of decks
+     */
+    public void distributeCards(int n, Card[] cards ,Player[] players, CardDeck[] decks){
+        Card[][] hands = new Card[n][4];
+        int cardIndex = 0;
+
+        for(int i =0; i< 4;i++){
+            for (int j = 9; j < n; j++){
+                hands[j][i] = cards[cardIndex++];
+            }
+
+        }
+        for(int i = 0; i < n; i ++){
+            players[i].setHand(hands[i]);
+        }
+        for(int i =n*4; i<n*8;i++){
+            decks[i%n].populate(cards[i]);
+        }
+    }
+    private Card[] packAsArray(String filepath, int playercount) throws IOException{
+        int cardsCount = playercount*8;
+        Card[] cards = new Card[cardsCount];
+        try (BufferedReader br = new BufferedReader(new FileReader(filepath))) {
+            for (int i = 0; i < cardsCount; i++) {
+                cards[i] = new Card(Integer.parseInt(br.readLine().trim()));
+            }
+        }
+        return cards;
+    }
+
+
+
+
+
+    public void gameBegin(){
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Please enter the number of players: ");
+        int n = scanner.nextInt();
+        scanner.nextLine();
+        System.out.println("Please enter location of pack to load: ");
+        String packString = scanner.nextLine();
+        Card[] allCards = new Card[n*8];
+
+        try {
+            //checkPack here
+            allCards = packAsArray(packString, n);
+
+        } catch (Exception e) {
+            System.out.println(e.getMessage() + e.getStackTrace());
+        }
+        CardDeck[] decks = new CardDeck[n];
+        Player[] players = new Player[n];
+        for(int i = 0; i < n; i++){
+            decks[i] = new CardDeck(i+1);
+        }
+        for (int i = 0; i < n; i++){
+            players[i] = new Player(i+1, decks[i], (i+1 == n) ? decks[0] : decks[i+1], won);
+        }
+        distributeCards(n, allCards, players, decks);
+        for(int i = 0; i<n ; i++){
+            players[i].run();
+        }
+
+
+
+
+
+
+
+
+    }
+    public static void main(String[] args) {
+        CardGame currGame = new CardGame();
+        currGame.gameBegin();
+    }
+
+
+    //public void checkPack(String fileName, int n){
+    //try(FileReader input = new FileReader(fileName)){}
+    //}
+
+}
