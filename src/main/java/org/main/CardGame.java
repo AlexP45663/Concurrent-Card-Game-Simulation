@@ -37,6 +37,7 @@ public class CardGame extends Thread{
     private Card[] packAsArray(String filepath, int playercount) throws IOException{
         int cardsCount = playercount*8;
         Card[] cards = new Card[cardsCount];
+        
         try (BufferedReader br = new BufferedReader(new FileReader(filepath))) {
             for (int i = 0; i < cardsCount; i++) {
                 cards[i] = new Card(Integer.parseInt(br.readLine().trim()));
