@@ -7,8 +7,24 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 public class CardGame extends Thread{
     final private AtomicBoolean won = new AtomicBoolean(false);
-    public CardGame(){
+    private int numberOfPlayers;
+    private String packLocation;
 
+    public CardGame(int numberOfPlayers, String packLocation){
+        this.numberOfPlayers = numberOfPlayers;
+        this.packLocation = packLocation;
+
+    }
+    public CardGame(){
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Please enter location of pack to load: ");
+        String packString = scanner.nextLine();
+        System.out.println("Please enter the number of players: ");
+        int n = scanner.nextInt();
+        scanner.close();
+        
+        this.numberOfPlayers = n;
+        this.packLocation = packString;
     }
     /**
      * Distributes the cards at the start of the game
@@ -37,6 +53,7 @@ public class CardGame extends Thread{
     private Card[] packAsArray(String filepath, int playercount) throws IOException{
         int cardsCount = playercount*8;
         Card[] cards = new Card[cardsCount];
+        
         try (BufferedReader br = new BufferedReader(new FileReader(filepath))) {
             for (int i = 0; i < cardsCount; i++) {
                 cards[i] = new Card(Integer.parseInt(br.readLine().trim()));
@@ -47,20 +64,29 @@ public class CardGame extends Thread{
 
 
 
-
-
-    public void gameBegin(){
+    public String getFile(){
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Please enter location of pack to load: ");
+        String packString = scanner.nextLine();
+        scanner.close();
+        return packString;
+    }
+    public int getNumberOfPlayers(){
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the number of players: ");
         int n = scanner.nextInt();
-        scanner.nextLine();
-        System.out.println("Please enter location of pack to load: ");
-        String packString = scanner.nextLine();
+        scanner.close();
+        return n;
+    }
+     
+    public void gameBegin(){
+        
+        int n = this.numberOfPlayers;
         Card[] allCards = new Card[n*8];
 
         try {
             //checkPack here
-            allCards = packAsArray(packString, n);
+            allCards = packAsArray(this.packLocation, n);
 
         } catch (Exception e) {
             System.out.println(e.getMessage() + e.getStackTrace());
@@ -77,7 +103,8 @@ public class CardGame extends Thread{
         for(int i = 0; i<n ; i++){
             players[i].run();
         }
-
+            
+        
 
 
 
@@ -86,9 +113,10 @@ public class CardGame extends Thread{
 
 
     }
+        
     public static void main(String[] args) {
         CardGame currGame = new CardGame();
-        currGame.gameBegin();
+
     }
 
 

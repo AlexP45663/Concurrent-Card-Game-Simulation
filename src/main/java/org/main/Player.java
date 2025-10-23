@@ -73,9 +73,9 @@ public class Player extends Thread{
      * Chooses a random card for the player to discard (not including the cards where the denomination is equal to the players index)
      * @return index of the card to be discarded in the players hand array
      */
-    synchronized private int chooseCard() {
+    synchronized public int chooseCard() {
         LinkedList<Integer> chooseFrom = new LinkedList<Integer>();
-        for(int i =0;i<3;i++){
+        for(int i =0;i<4;i++){
             if(this.hand[i].getDenom() != this.index){
                 chooseFrom.add(i);
             }
@@ -84,7 +84,27 @@ public class Player extends Thread{
         int randomindex = r.nextInt(chooseFrom.size());
         return chooseFrom.get(randomindex);
     }
-    private void drawAndDiscard(){
+    public void WriteHandToFile(int newCard, int oldCard){
+        String fileName = "player" + this.index + "_output.txt";
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
+            writer.write("player " + this.index + " draws" + newCard + " from deck " + this.leftDeck.getIndex());
+            writer.newLine();
+            writer.write("player " + this.index + " discards" + oldCard + " to deck " + this.rightDeck.getIndex());
+            writer.newLine();
+            writer.write("player " + this.index + " current hand is");
+            for (int i = 0; i < this.hand.length; i++) {
+                writer.write(" " + this.hand[i].getDenom());
+            }
+            writer.newLine();
+
+
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+
+    }
+    public void drawAndDiscard(){
         //synchronizing across both the left and right deck to ensure that the action is atomic
         Card newCard;
         Card oldCard;
@@ -97,22 +117,8 @@ public class Player extends Thread{
                 this.hand[cardIndex]= newCard;
             }
         }
-        String fileName = "player" + this.index + "_output.txt";
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
-            writer.write("player " + this.index + " draws" + newCard.getDenom() + " from deck " + this.leftDeck.getIndex());
-            writer.newLine();
-            writer.write("player " + this.index + " discards" + newCard.getDenom() + " to deck " + this.rightDeck.getIndex());
-            writer.newLine();
-            writer.write("player " + this.index + " current hand is");
-            for (int i = 0; i < this.hand.length; i++) {
-                writer.write(" " + this.hand[i].getDenom());
-            }
-            writer.newLine();
-
-
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
+        WriteHandToFile(newCard.getDenom(), oldCard.getDenom());
+        
 
     }
 
