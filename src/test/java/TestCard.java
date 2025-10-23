@@ -1,5 +1,3 @@
-
-
 import org.junit.jupiter.api.Assertions;
 import org.main.Card;
 import org.junit.jupiter.api.Test;

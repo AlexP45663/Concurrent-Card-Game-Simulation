@@ -57,7 +57,7 @@ public class CardGame extends Thread{
         System.out.println("Please enter location of pack to load: ");
         String packString = scanner.nextLine();
         Card[] allCards = new Card[n*8];
-
+        scanner.close();
         try {
             //checkPack here
             allCards = packAsArray(packString, n);
