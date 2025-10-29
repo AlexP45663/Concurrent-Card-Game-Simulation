@@ -1,6 +1,6 @@
 package org.main;
 
-public class Card extends Thread {
+public class Card {
     private int denomination;
 
     public Card(int var1) {

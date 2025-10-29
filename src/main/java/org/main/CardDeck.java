@@ -32,7 +32,7 @@ public class CardDeck {
     }
 
     public synchronized void push(Card card){
-        this.deck.add(card);
+        this.deck.addLast(card);
 
     }
 
