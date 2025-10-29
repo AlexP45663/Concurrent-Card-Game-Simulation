@@ -1,7 +1,5 @@
 package org.main;
-import java.io.BufferedReader;
-import java.io.FileReader;
-import java.io.IOException;
+import java.io.*;
 import java.util.Scanner;
 import java.util.concurrent.atomic.AtomicBoolean;
 
@@ -50,15 +48,22 @@ public class CardGame extends Thread{
             decks[i%n].populate(cards[i]);
         }
     }
-    private Card[] packAsArray(String filepath, int playercount) throws IOException{
-        int cardsCount = playercount*8;
+    private Card[] packAsArray(String fileName, int playerCount) throws IOException {
+        int cardsCount = playerCount * 8;
         Card[] cards = new Card[cardsCount];
-        
-        try (BufferedReader br = new BufferedReader(new FileReader(filepath))) {
-            for (int i = 0; i < cardsCount; i++) {
-                cards[i] = new Card(Integer.parseInt(br.readLine().trim()));
+
+        try (InputStream inputStream = getClass().getClassLoader().getResourceAsStream("packs/" + fileName)) {
+            if (inputStream == null) {
+                throw new FileNotFoundException("Resource not found: packs/" + fileName);
+            }
+
+            try (BufferedReader br = new BufferedReader(new InputStreamReader(inputStream))) {
+                for (int i = 0; i < cardsCount; i++) {
+                    cards[i] = new Card(Integer.parseInt(br.readLine().trim()));
+                }
             }
         }
+
         return cards;
     }
 

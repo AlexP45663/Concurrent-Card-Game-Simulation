@@ -1,5 +1,6 @@
 package org.main;
 
+import java.io.File;
 import java.util.LinkedList;
 import java.util.Random;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -33,7 +34,7 @@ public class Player extends Thread{
      * Checks if the players has won (if all the cards in their hand are equal)
      * @return boolean, returns True if player won False otherwise
      */
-    public boolean hasWon(){
+    private boolean hasWon(){
         boolean win = true;
         int card1 = hand[0].getDenom();
         for(int i = 1; i<=3; i++){
@@ -73,7 +74,7 @@ public class Player extends Thread{
      * Chooses a random card for the player to discard (not including the cards where the denomination is equal to the players index)
      * @return index of the card to be discarded in the players hand array
      */
-    synchronized public int chooseCard() {
+    private int chooseCard() {
         LinkedList<Integer> chooseFrom = new LinkedList<Integer>();
         for(int i =0;i<4;i++){
             if(this.hand[i].getDenom() != this.index){
@@ -84,12 +85,15 @@ public class Player extends Thread{
         int randomindex = r.nextInt(chooseFrom.size());
         return chooseFrom.get(randomindex);
     }
-    public void WriteHandToFile(int newCard, int oldCard){
+    private void WriteHandToFile(int newCard, int oldCard){
         String fileName = "player" + this.index + "_output.txt";
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
-            writer.write("player " + this.index + " draws" + newCard + " from deck " + this.leftDeck.getIndex());
+        File outputDir = new File("game-data");
+
+        File file = new File(outputDir, fileName);
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(file))) {
+            writer.write("player " + this.index + " draws " + newCard + " from deck " + this.leftDeck.getIndex());
             writer.newLine();
-            writer.write("player " + this.index + " discards" + oldCard + " to deck " + this.rightDeck.getIndex());
+            writer.write("player " + this.index + " discards " + oldCard + " to deck " + this.rightDeck.getIndex());
             writer.newLine();
             writer.write("player " + this.index + " current hand is");
             for (int i = 0; i < this.hand.length; i++) {
@@ -104,7 +108,7 @@ public class Player extends Thread{
 
 
     }
-    public void drawAndDiscard(){
+    private void drawAndDiscard(){
         //synchronizing across both the left and right deck to ensure that the action is atomic
         Card newCard;
         Card oldCard;
