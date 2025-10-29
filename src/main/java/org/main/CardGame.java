@@ -17,7 +17,7 @@ public class CardGame extends Thread{
      * @param players array of players
      * @param decks array of decks
      */
-    public void distributeCards(int n, Card[] cards ,Player[] players, CardDeck[] decks){
+    private void distributeCards(int n, Card[] cards ,Player[] players, CardDeck[] decks){
         Card[][] hands = new Card[n][4];
         int cardIndex = 0;
 
@@ -58,14 +58,14 @@ public class CardGame extends Thread{
 
 
 
-    public String getPackLocation(){
+    private String getPackLocation(){
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter location of pack to load: ");
         String packString = scanner.nextLine();
         scanner.close();
         return packString;
     }
-    public int getNumberOfPlayers(){
+    private int getNumberOfPlayers(){
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the number of players: ");
         int n = scanner.nextInt();

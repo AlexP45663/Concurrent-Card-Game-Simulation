@@ -1,5 +1,4 @@
-import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.BeforeEach;
+
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Assertions;
 import org.main.CardDeck;
@@ -8,10 +7,9 @@ import org.main.Player;
 
 import java.lang.reflect.Field;
 import java.util.LinkedList;
-import java.util.Random;
 
 import java.lang.reflect.Method;
-import java.util.concurrent.atomic.AtomicBoolean;
+
 
 public class TestPlayer {
     Player p1;
