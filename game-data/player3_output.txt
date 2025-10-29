@@ -1,0 +1,76 @@
+player 3 initial hand 4 2 6 10
+player 3 draws 1 from deck 3
+player 3 discards 10 to deck 4
+player 3 current hand is 4 2 6 1
+player 3 draws 5 from deck 3
+player 3 discards 4 to deck 4
+player 3 current hand is 5 2 6 1
+player 3 draws 9 from deck 3
+player 3 discards 1 to deck 4
+player 3 current hand is 5 2 6 9
+player 3 draws 13 from deck 3
+player 3 discards 5 to deck 4
+player 3 current hand is 13 2 6 9
+player 3 draws 13 from deck 3
+player 3 discards 13 to deck 4
+player 3 current hand is 13 2 6 9
+player 3 draws 1 from deck 3
+player 3 discards 2 to deck 4
+player 3 current hand is 13 1 6 9
+player 3 draws 13 from deck 3
+player 3 discards 6 to deck 4
+player 3 current hand is 13 1 13 9
+player 3 draws 9 from deck 3
+player 3 discards 13 to deck 4
+player 3 current hand is 13 1 9 9
+player 3 draws 4 from deck 3
+player 3 discards 9 to deck 4
+player 3 current hand is 13 1 9 4
+player 3 draws 8 from deck 3
+player 3 discards 4 to deck 4
+player 3 current hand is 13 1 9 8
+player 3 draws 12 from deck 3
+player 3 discards 8 to deck 4
+player 3 current hand is 13 1 9 12
+player 3 draws 7 from deck 3
+player 3 discards 13 to deck 4
+player 3 current hand is 7 1 9 12
+player 3 draws 12 from deck 3
+player 3 discards 9 to deck 4
+player 3 current hand is 7 1 12 12
+player 3 draws 8 from deck 3
+player 3 discards 12 to deck 4
+player 3 current hand is 7 1 8 12
+player 3 draws 11 from deck 3
+player 3 discards 1 to deck 4
+player 3 current hand is 7 11 8 12
+player 3 draws 5 from deck 3
+player 3 discards 7 to deck 4
+player 3 current hand is 5 11 8 12
+player 3 draws 11 from deck 3
+player 3 discards 11 to deck 4
+player 3 current hand is 5 11 8 12
+player 3 draws 3 from deck 3
+player 3 discards 5 to deck 4
+player 3 current hand is 3 11 8 12
+player 3 draws 10 from deck 3
+player 3 discards 12 to deck 4
+player 3 current hand is 3 11 8 10
+player 3 draws 7 from deck 3
+player 3 discards 11 to deck 4
+player 3 current hand is 3 7 8 10
+player 3 draws 6 from deck 3
+player 3 discards 8 to deck 4
+player 3 current hand is 3 7 6 10
+player 3 draws 7 from deck 3
+player 3 discards 10 to deck 4
+player 3 current hand is 3 7 6 7
+player 3 draws 7 from deck 3
+player 3 discards 7 to deck 4
+player 3 current hand is 3 7 6 7
+player 3 draws 13 from deck 3
+player 3 discards 6 to deck 4
+player 3 current hand is 3 7 13 7
+player 3 draws 10 from deck 3
+player 3 discards 7 to deck 4
+player 3 current hand is 3 7 13 10

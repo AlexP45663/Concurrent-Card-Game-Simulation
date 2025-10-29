@@ -95,7 +95,7 @@ public class CardGame extends Thread{
         }
         distributeCards(n, allCards, players, decks);
         for(int i = 0; i<n ; i++){
-            players[i].run();
+            players[i].start();
         }
             //
         

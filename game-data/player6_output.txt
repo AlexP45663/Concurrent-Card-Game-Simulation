@@ -1,0 +1,16 @@
+player 6 initial hand 15 12 13 17
+player 6 draws 13 from deck 6
+player 6 discards 17 to deck 1
+player 6 current hand is 15 12 13 13
+player 6 draws 11 from deck 6
+player 6 discards 12 to deck 1
+player 6 current hand is 15 11 13 13
+player 6 draws 5 from deck 6
+player 6 discards 13 to deck 1
+player 6 current hand is 15 11 13 5
+player 6 draws 12 from deck 6
+player 6 discards 13 to deck 1
+player 6 current hand is 15 11 12 5
+player 6 draws 9 from deck 6
+player 6 discards 12 to deck 1
+player 6 current hand is 15 11 9 5
