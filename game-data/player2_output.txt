@@ -1,637 +1,88 @@
-player 2 initial hand 12 11 5 14
-player 2 draws 1 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 12 11 5 1
+player 2 initial hand: 8 19 8 13
 player 2 draws 9 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 9 11 5 1
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 9 11 5 1
-player 2 draws 10 from deck 2
-player 2 discards 5 to deck 3
-player 2 current hand is 9 11 10 1
-player 2 draws 19 from deck 2
-player 2 discards 1 to deck 3
-player 2 current hand is 9 11 10 19
-player 2 draws 2 from deck 2
+player 2 discards 8 to deck 3
+player 2 current hand is 9 19 8 13
+player 2 draws 9 from deck 2
 player 2 discards 9 to deck 3
-player 2 current hand is 2 11 10 19
+player 2 current hand is 9 19 8 13
+player 2 draws 19 from deck 2
+player 2 discards 13 to deck 3
+player 2 current hand is 9 19 8 19
+player 2 draws 3 from deck 2
+player 2 discards 9 to deck 3
+player 2 current hand is 3 19 8 19
+player 2 draws 16 from deck 2
+player 2 discards 8 to deck 3
+player 2 current hand is 3 19 16 19
+player 2 draws 20 from deck 2
+player 2 discards 16 to deck 3
+player 2 current hand is 3 19 20 19
+player 2 draws 19 from deck 2
+player 2 discards 19 to deck 3
+player 2 current hand is 3 19 20 19
+player 2 draws 18 from deck 2
+player 2 discards 19 to deck 3
+player 2 current hand is 3 19 20 18
 player 2 draws 12 from deck 2
 player 2 discards 19 to deck 3
-player 2 current hand is 2 11 10 12
-player 2 draws 8 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 11 8 12
-player 2 draws 2 from deck 2
+player 2 current hand is 3 12 20 18
+player 2 draws 20 from deck 2
+player 2 discards 20 to deck 3
+player 2 current hand is 3 12 20 18
+player 2 draws 13 from deck 2
 player 2 discards 12 to deck 3
-player 2 current hand is 2 11 8 2
-player 2 draws 15 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 15 8 2
-player 2 draws 10 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 15 10 2
-player 2 draws 12 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 12 10 2
+player 2 current hand is 3 13 20 18
 player 2 draws 6 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 12 6 2
-player 2 draws 5 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 5 6 2
-player 2 draws 15 from deck 2
-player 2 discards 5 to deck 3
-player 2 current hand is 2 15 6 2
-player 2 draws 17 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 17 6 2
-player 2 draws 8 from deck 2
+player 2 discards 18 to deck 3
+player 2 current hand is 3 13 20 6
+player 2 draws 14 from deck 2
+player 2 discards 20 to deck 3
+player 2 current hand is 3 13 14 6
+player 2 draws 7 from deck 2
+player 2 discards 13 to deck 3
+player 2 current hand is 3 7 14 6
+player 2 draws 3 from deck 2
+player 2 discards 3 to deck 3
+player 2 current hand is 3 7 14 6
+player 2 draws 16 from deck 2
+player 2 discards 14 to deck 3
+player 2 current hand is 3 7 16 6
+player 2 draws 20 from deck 2
+player 2 discards 3 to deck 3
+player 2 current hand is 20 7 16 6
+player 2 draws 9 from deck 2
+player 2 discards 20 to deck 3
+player 2 current hand is 9 7 16 6
+player 2 draws 6 from deck 2
+player 2 discards 7 to deck 3
+player 2 current hand is 9 6 16 6
+player 2 draws 16 from deck 2
+player 2 discards 9 to deck 3
+player 2 current hand is 16 6 16 6
+player 2 draws 11 from deck 2
+player 2 discards 16 to deck 3
+player 2 current hand is 16 6 11 6
+player 2 draws 3 from deck 2
+player 2 discards 16 to deck 3
+player 2 current hand is 3 6 11 6
+player 2 draws 18 from deck 2
 player 2 discards 6 to deck 3
-player 2 current hand is 2 17 8 2
+player 2 current hand is 3 6 11 18
 player 2 draws 13 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 17 13 2
-player 2 draws 11 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 11 13 2
-player 2 draws 9 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 9 13 2
-player 2 draws 13 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 9 13 2
-player 2 draws 11 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 9 11 2
-player 2 draws 16 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 9 16 2
-player 2 draws 2 from deck 2
-player 2 discards 16 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 20 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 12 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 12 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 20 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 10 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 18 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 10 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 18 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 11 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 14 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 7 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 7 2 2
-player 2 draws 10 from deck 2
-player 2 discards 7 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 11 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 14 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 12 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 11 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 19 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 19 2 2
-player 2 draws 12 from deck 2
-player 2 discards 19 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 17 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 15 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 10 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 10 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 11 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 20 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 12 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 9 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 8 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 15 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 11 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 15 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 17 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 16 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 16 2 2
-player 2 draws 13 from deck 2
-player 2 discards 16 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 12 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 9 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 13 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 8 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 11 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 20 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 10 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 12 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 20 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 18 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 10 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 10 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 14 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 12 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 18 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 11 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 17 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 7 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 7 2 2
-player 2 draws 15 from deck 2
-player 2 discards 7 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 12 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 19 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 19 2 2
-player 2 draws 14 from deck 2
-player 2 discards 19 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 9 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 10 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 10 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 11 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 8 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 15 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 15 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 12 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 12 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 20 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 17 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 11 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 13 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 11 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 9 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 20 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 20 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 12 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 10 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 18 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 18 2 2
+player 2 discards 3 to deck 3
+player 2 current hand is 13 6 11 18
 player 2 draws 14 from deck 2
 player 2 discards 18 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 8 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 16 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 16 2 2
-player 2 draws 18 from deck 2
-player 2 discards 16 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 12 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 11 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 12 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 13 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 17 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 10 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 7 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 7 2 2
-player 2 draws 10 from deck 2
-player 2 discards 7 to deck 3
-player 2 current hand is 2 10 2 2
+player 2 current hand is 13 6 11 14
 player 2 draws 9 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 10 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 15 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 11 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
 player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 11 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 19 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 19 2 2
-player 2 draws 11 from deck 2
-player 2 discards 19 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 12 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 8 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 20 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 15 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 13 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 13 2 2
+player 2 current hand is 13 6 9 14
 player 2 draws 14 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 11 from deck 2
+player 2 discards 6 to deck 3
+player 2 current hand is 13 14 9 14
+player 2 draws 12 from deck 2
 player 2 discards 14 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 15 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 17 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 20 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 9 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 10 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 10 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 12 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 20 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 18 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 12 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 11 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 13 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 16 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 16 2 2
-player 2 draws 12 from deck 2
-player 2 discards 16 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 12 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 7 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 7 2 2
-player 2 draws 11 from deck 2
-player 2 discards 7 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 17 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 9 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 10 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 8 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 10 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 14 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 18 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 10 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 19 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 19 2 2
-player 2 draws 10 from deck 2
-player 2 discards 19 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 15 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 11 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 20 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 13 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 14 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 8 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 11 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 12 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 11 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 20 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 17 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 9 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 15 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 10 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 12 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 20 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 10 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 16 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 16 2 2
-player 2 draws 7 from deck 2
-player 2 discards 16 to deck 3
-player 2 current hand is 2 7 2 2
-player 2 draws 15 from deck 2
-player 2 discards 7 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 18 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 12 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 17 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 17 2 2
-player 2 draws 12 from deck 2
-player 2 discards 17 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 12 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 12 2 2
-player 2 draws 11 from deck 2
-player 2 discards 12 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 18 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 18 2 2
-player 2 draws 14 from deck 2
-player 2 discards 18 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 10 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 9 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 13 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 10 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 8 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 11 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 15 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 11 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 13 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 13 2 2
-player 2 draws 19 from deck 2
-player 2 discards 13 to deck 3
-player 2 current hand is 2 19 2 2
-player 2 draws 20 from deck 2
-player 2 discards 19 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 8 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 8 2 2
-player 2 draws 14 from deck 2
-player 2 discards 8 to deck 3
-player 2 current hand is 2 14 2 2
-player 2 draws 11 from deck 2
-player 2 discards 14 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 11 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 15 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 11 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 11 2 2
-player 2 draws 10 from deck 2
-player 2 discards 11 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 20 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 20 2 2
-player 2 draws 10 from deck 2
-player 2 discards 20 to deck 3
-player 2 current hand is 2 10 2 2
-player 2 draws 9 from deck 2
-player 2 discards 10 to deck 3
-player 2 current hand is 2 9 2 2
-player 2 draws 15 from deck 2
-player 2 discards 9 to deck 3
-player 2 current hand is 2 15 2 2
-player 2 draws 12 from deck 2
-player 2 discards 15 to deck 3
-player 2 current hand is 2 12 2 2
+player 2 current hand is 13 12 9 14
+player 3 has informed player 2 that player 3 has won
+player 2 exits
+player 2 final hand:  13 12 9 14

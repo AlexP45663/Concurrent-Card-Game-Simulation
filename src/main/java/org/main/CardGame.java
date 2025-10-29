@@ -60,13 +60,44 @@ public class CardGame extends Thread{
 
 
 
-    private String getPackLocation(){
+    private String getPackLocation(int n){
         Scanner scanner = new Scanner(System.in);
+        boolean validPack = false;
+        String fileName = "";
         System.out.println("Please enter location of pack to load: ");
-        String packString = scanner.nextLine();
+        while(!validPack){
+            fileName = scanner.nextLine();
+            try {
+                if (checkPack(fileName, n)) {
+                    validPack = true;
+                    return fileName;//returns if lines is correct amount
+                } else {
+                    System.out.println("Invalid pack file. Please ensure it has " + (n * 8) + " lines. Try again: ");
+                }//file exists but wrong amount of line
+            } catch (IOException e) {
+                System.out.println("Error reading pack file: " + e.getMessage() + ". Please try again: ");//file does not exist
+            }
+        }
         scanner.close();
-        return packString;
+        return fileName;
     }
+
+    private boolean checkPack(String fileName, int n) throws IOException {
+        int expectedLines = n * 8;
+        try (InputStream inputStream = getClass().getClassLoader().getResourceAsStream(fileName)) {
+            if (inputStream == null) {
+                throw new FileNotFoundException("Resource not found: " + fileName);//error if file not found
+            }
+            try (BufferedReader br = new BufferedReader(new InputStreamReader(inputStream))) {
+                int lineCount = 0;// counts lines 
+                while (br.readLine() != null) {
+                    lineCount++;
+                }
+                return lineCount == expectedLines;//returns true if correct amount of lines
+            }
+        }
+    }
+
     private int getNumberOfPlayers(){
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the number of players: ");
@@ -79,7 +110,7 @@ public class CardGame extends Thread{
         
         int n = getNumberOfPlayers();
         Card[] allCards = new Card[n*8];
-        String packString = getPackLocation();
+        String packString = getPackLocation(n);
         try {
             //checkPack here
             allCards = packAsArray(packString, n);
@@ -93,12 +124,23 @@ public class CardGame extends Thread{
             decks[i] = new CardDeck(i+1);
         }
         for (int i = 0; i < n; i++){
-            players[i] = new Player(i+1, decks[i], (i+1 == n) ? decks[0] : decks[i+1], won);
+            players[i] = new Player(i+1, decks[i], (i+1 == n) ? decks[0] : decks[i+1], won,whoWon);
         }
         distributeCards(n, allCards, players, decks);
         for(int i = 0; i<n ; i++){
             players[i].start();
         }
+        while(!won.get()){
+            try {
+                Thread.sleep(50);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+            }
+        }       
+        for(int i = 0; i<n ; i++){
+            decks[i].writeDeck();
+        }
+
         
         
 
