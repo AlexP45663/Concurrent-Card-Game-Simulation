@@ -101,7 +101,7 @@ public class Player extends Thread{
             }
             writer.newLine();
 
-
+//
         } catch (IOException e) {
             e.printStackTrace();
         }
