@@ -75,7 +75,7 @@ public class Player extends Thread{
                     whoWon.set(this.index);
                     System.out.println("Player " + this.index + " won!");
                 }
-            }
+            }//
 
         }
 
