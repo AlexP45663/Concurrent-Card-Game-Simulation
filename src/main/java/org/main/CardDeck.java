@@ -1,5 +1,9 @@
 package org.main;
 
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
 import java.util.LinkedList;
 
 
@@ -41,6 +45,20 @@ public class CardDeck {
     public synchronized void push(Card card) {
     deck.addLast(card);
     notifyAll(); // wake up waiting threads
+    }
+    public void writeDeck(){
+        String fileName = "deck" + this.index + "_output.txt";
+        File outputDir = new File("game-data");
+        File file = new File(outputDir, fileName);
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(file,false))) {
+            writer.write("deck " + this.index + " final contents:");
+            for (int i = 0; i < this.deck.size(); i++) {
+                writer.write(" " + this.deck.get(i).getDenom());
+            }
+            writer.newLine();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 
 

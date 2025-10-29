@@ -59,10 +59,10 @@ public class TestCardGame {
                 new CardDeck(4)
         };
         Player[] players = {
-                new Player(1, null, null,null),
-                new Player(2, null, null,null),
-                new Player(3, null, null,null),
-                new Player(4, null, null,null),
+                new Player(1, null, null,null, null),
+                new Player(2, null, null,null, null),
+                new Player(3, null, null,null, null),
+                new Player(4, null, null,null, null),
         };
         Card[] allCards = (Card[]) packAsArray.invoke(game, "packs/four.txt", 4);
 

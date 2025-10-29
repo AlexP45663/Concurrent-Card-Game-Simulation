@@ -17,7 +17,7 @@ public class TestPlayer {
 
     @Test
     public void testHasWon() throws Exception {
-        Player player = new Player(1, null, null, null);
+        Player player = new Player(1, null, null, null, null);
         Card[] winningHand = {
                 new Card(5),
                 new Card(5),
@@ -45,7 +45,7 @@ public class TestPlayer {
 
     @Test
     public void testDoesntChooseIndexDenomInChooseCard() throws Exception {
-        Player player = new Player(2, null, null, null);
+        Player player = new Player(2, null, null, null, null);
         Card[] hand = {
                 new Card(2),
                 new Card(2),
@@ -67,7 +67,7 @@ public class TestPlayer {
 
     @Test
     public void testChooseCardRandomness() throws Exception {
-        Player player = new Player(3, null, null, null);
+        Player player = new Player(3, null, null, null, null);
         Card[] hand = {
                 new Card(1),
                 new Card(2),
@@ -100,7 +100,7 @@ public class TestPlayer {
         CardDeck rDeck = new CardDeck(3);
         lDeck.populate(new Card(4));
 
-        Player player = new Player(2, lDeck, rDeck, null);
+        Player player = new Player(2, lDeck, rDeck, null, null);
         Card[] hand = {
                 new Card(2),
                 new Card(2),
