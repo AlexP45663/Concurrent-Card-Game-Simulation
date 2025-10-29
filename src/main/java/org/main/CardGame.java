@@ -2,9 +2,11 @@ package org.main;
 import java.io.*;
 import java.util.Scanner;
 import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
 
 public class CardGame extends Thread{
     final private AtomicBoolean won = new AtomicBoolean(false);
+    final private AtomicInteger whoWon = new AtomicInteger(0);
 
 
     public CardGame(){
@@ -97,7 +99,7 @@ public class CardGame extends Thread{
         for(int i = 0; i<n ; i++){
             players[i].start();
         }
-            //
+        
         
 
 

@@ -61,7 +61,7 @@ public class Player extends Thread{
         }
 
         if( hasWon()){
-            gameWon.set(true);;
+            gameWon.set(true);
         }
         while(gameWon.get() != true){
             drawAndDiscard();
@@ -70,6 +70,7 @@ public class Player extends Thread{
             }
 
         }
+
 
     }
     /**
@@ -109,22 +110,24 @@ public class Player extends Thread{
     }
 }
 
-    private void drawAndDiscard(){
-        //synchronizing across both the left and right deck to ensure that the action is atomic
-        Card newCard;
-        Card oldCard;
-        synchronized (this.leftDeck) {
-            synchronized (this.rightDeck) {
-                int cardIndex = chooseCard();
-                oldCard = this.hand[cardIndex];
-                this.rightDeck.push(oldCard);
-                newCard = this.leftDeck.pop();
-                this.hand[cardIndex]= newCard;
-            }
+    private void drawAndDiscard() {
+    Card newCard;
+    Card oldCard;
+ 
+    CardDeck firstLock = this.leftDeck.getIndex() < this.rightDeck.getIndex() ? this.leftDeck : this.rightDeck;
+    CardDeck secondLock = (firstLock == this.leftDeck) ? this.rightDeck : this.leftDeck;
+ 
+    synchronized (firstLock) {
+        synchronized (secondLock) {
+            int cardIndex = chooseCard();
+            oldCard = this.hand[cardIndex];
+            this.rightDeck.push(oldCard);
+            newCard = this.leftDeck.pop();
+            this.hand[cardIndex] = newCard;
         }
-        WriteHandToFile(newCard.getDenom(), oldCard.getDenom());
-        
-
+    }
+ 
+    WriteHandToFile(newCard.getDenom(), oldCard.getDenom());
     }
 
 }

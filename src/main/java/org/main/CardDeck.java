@@ -26,14 +26,21 @@ public class CardDeck {
      * Removes and returns a card from the front of the list
      * @return
      */
-    public synchronized Card pop(){
-        return this.deck.removeFirst();
-
+    public synchronized Card pop() {
+    while (deck.isEmpty()) {
+        try {
+            wait(); // wait until a card is pushed
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            return null;
+        }
+        }
+        return deck.removeFirst();
     }
-
-    public synchronized void push(Card card){
-        this.deck.addLast(card);
-
+ 
+    public synchronized void push(Card card) {
+    deck.addLast(card);
+    notifyAll(); // wake up waiting threads
     }
 
 

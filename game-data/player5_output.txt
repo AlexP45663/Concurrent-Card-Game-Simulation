@@ -1,91 +1,631 @@
 player 5 initial hand 15 18 10 9
 player 5 draws 16 from deck 5
-player 5 discards 9 to deck 6
-player 5 current hand is 15 18 10 16
+player 5 discards 15 to deck 6
+player 5 current hand is 16 18 10 9
 player 5 draws 11 from deck 5
-player 5 discards 10 to deck 6
-player 5 current hand is 15 18 11 16
+player 5 discards 9 to deck 6
+player 5 current hand is 16 18 10 11
 player 5 draws 12 from deck 5
-player 5 discards 18 to deck 6
-player 5 current hand is 15 12 11 16
+player 5 discards 11 to deck 6
+player 5 current hand is 16 18 10 12
 player 5 draws 5 from deck 5
 player 5 discards 12 to deck 6
-player 5 current hand is 15 5 11 16
-player 5 draws 15 from deck 5
+player 5 current hand is 16 18 10 5
+player 5 draws 11 from deck 5
 player 5 discards 16 to deck 6
-player 5 current hand is 15 5 11 15
-player 5 draws 1 from deck 5
-player 5 discards 11 to deck 6
-player 5 current hand is 15 5 1 15
-player 5 draws 1 from deck 5
-player 5 discards 15 to deck 6
-player 5 current hand is 15 5 1 1
-player 5 draws 11 from deck 5
-player 5 discards 1 to deck 6
-player 5 current hand is 15 5 11 1
-player 5 draws 20 from deck 5
-player 5 discards 11 to deck 6
-player 5 current hand is 15 5 20 1
-player 5 draws 2 from deck 5
-player 5 discards 20 to deck 6
-player 5 current hand is 15 5 2 1
-player 5 draws 20 from deck 5
-player 5 discards 15 to deck 6
-player 5 current hand is 20 5 2 1
+player 5 current hand is 11 18 10 5
 player 5 draws 14 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 14 18 10 5
+player 5 draws 1 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 14 1 10 5
+player 5 draws 2 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 14 1 2 5
+player 5 draws 20 from deck 5
 player 5 discards 2 to deck 6
-player 5 current hand is 20 5 14 1
-player 5 draws 18 from deck 5
-player 5 discards 14 to deck 6
-player 5 current hand is 20 5 18 1
+player 5 current hand is 14 1 20 5
+player 5 draws 20 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 14 1 20 5
+player 5 draws 10 from deck 5
+player 5 discards 1 to deck 6
+player 5 current hand is 14 10 20 5
+player 5 draws 1 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 14 1 20 5
 player 5 draws 10 from deck 5
 player 5 discards 20 to deck 6
-player 5 current hand is 10 5 18 1
-player 5 draws 20 from deck 5
+player 5 current hand is 14 1 10 5
+player 5 draws 7 from deck 5
+player 5 discards 1 to deck 6
+player 5 current hand is 14 7 10 5
+player 5 draws 18 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 14 7 18 5
+player 5 draws 12 from deck 5
 player 5 discards 18 to deck 6
-player 5 current hand is 10 5 20 1
+player 5 current hand is 14 7 12 5
+player 5 draws 17 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 14 17 12 5
+player 5 draws 20 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 20 17 12 5
+player 5 draws 14 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 14 17 12 5
+player 5 draws 11 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 11 17 12 5
+player 5 draws 11 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 11 17 12 5
+player 5 draws 19 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 11 17 19 5
+player 5 draws 1 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 1 17 19 5
+player 5 draws 12 from deck 5
+player 5 discards 19 to deck 6
+player 5 current hand is 1 17 12 5
+player 5 draws 5 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 1 17 5 5
+player 5 draws 15 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 1 15 5 5
 player 5 draws 11 from deck 5
 player 5 discards 1 to deck 6
-player 5 current hand is 10 5 20 11
+player 5 current hand is 11 15 5 5
 player 5 draws 10 from deck 5
-player 5 discards 20 to deck 6
-player 5 current hand is 10 5 10 11
-player 5 draws 11 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 11 10 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 10 10 5 5
+player 5 draws 8 from deck 5
 player 5 discards 10 to deck 6
-player 5 current hand is 10 5 11 11
-player 5 draws 5 from deck 5
-player 5 discards 11 to deck 6
-player 5 current hand is 10 5 5 11
-player 5 draws 7 from deck 5
-player 5 discards 11 to deck 6
-player 5 current hand is 10 5 5 7
+player 5 current hand is 8 10 5 5
+player 5 draws 12 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 12 10 5 5
 player 5 draws 9 from deck 5
 player 5 discards 10 to deck 6
-player 5 current hand is 9 5 5 7
-player 5 draws 12 from deck 5
-player 5 discards 7 to deck 6
-player 5 current hand is 9 5 5 12
-player 5 draws 10 from deck 5
-player 5 discards 9 to deck 6
-player 5 current hand is 10 5 5 12
-player 5 draws 17 from deck 5
-player 5 discards 10 to deck 6
-player 5 current hand is 17 5 5 12
-player 5 draws 1 from deck 5
+player 5 current hand is 12 9 5 5
+player 5 draws 5 from deck 5
 player 5 discards 12 to deck 6
-player 5 current hand is 17 5 5 1
-player 5 draws 10 from deck 5
+player 5 current hand is 5 9 5 5
+player 5 draws 11 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 17 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 15 from deck 5
 player 5 discards 17 to deck 6
-player 5 current hand is 10 5 5 1
-player 5 draws 14 from deck 5
-player 5 discards 1 to deck 6
-player 5 current hand is 10 5 5 14
+player 5 current hand is 5 15 5 5
+player 5 draws 6 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 6 5 5
 player 5 draws 10 from deck 5
-player 5 discards 10 to deck 6
-player 5 current hand is 10 5 5 14
+player 5 discards 6 to deck 6
+player 5 current hand is 5 10 5 5
 player 5 draws 13 from deck 5
-player 5 discards 14 to deck 6
-player 5 current hand is 10 5 5 13
+player 5 discards 10 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 15 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 16 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 16 5 5
+player 5 draws 11 from deck 5
+player 5 discards 16 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 9 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 12 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 13 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 13 5 5
 player 5 draws 8 from deck 5
 player 5 discards 13 to deck 6
-player 5 current hand is 10 5 5 8
+player 5 current hand is 5 8 5 5
+player 5 draws 12 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 10 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 20 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 10 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 20 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 10 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 18 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 18 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 11 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 14 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 12 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 11 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 15 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 7 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 7 5 5
+player 5 draws 17 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 10 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 12 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 14 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 19 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 19 5 5
+player 5 draws 10 from deck 5
+player 5 discards 19 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 9 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 20 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 8 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 11 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 11 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 15 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 15 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 17 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 12 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 12 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 16 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 16 5 5
+player 5 draws 11 from deck 5
+player 5 discards 16 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 13 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 11 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 12 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 9 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 20 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 20 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 13 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 10 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 18 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 14 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 8 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 12 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 18 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 11 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 11 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 12 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 17 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 7 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 7 5 5
+player 5 draws 10 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 9 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 10 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 19 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 19 5 5
+player 5 draws 11 from deck 5
+player 5 discards 19 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 15 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 15 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 10 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 11 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 20 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 11 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 12 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 8 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 17 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 13 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 14 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 10 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 11 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 15 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 20 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 12 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 9 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 16 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 16 5 5
+player 5 draws 10 from deck 5
+player 5 discards 16 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 20 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 18 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 12 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 12 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 11 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 13 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 14 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 7 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 7 5 5
+player 5 draws 12 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 11 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 17 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 10 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 9 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 10 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 8 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 10 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 10 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 18 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 19 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 19 5 5
+player 5 draws 11 from deck 5
+player 5 discards 19 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 15 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 11 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 20 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 13 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 14 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 8 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 15 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 11 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 12 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 11 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 20 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 17 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 9 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 10 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 10 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 12 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 15 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 20 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 16 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 16 5 5
+player 5 draws 12 from deck 5
+player 5 discards 16 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 7 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 7 5 5
+player 5 draws 12 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 18 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 12 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 17 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 13 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 11 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 14 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 18 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 9 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 10 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 10 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 19 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 19 5 5
+player 5 draws 11 from deck 5
+player 5 discards 19 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 8 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 15 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 13 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 13 5 5
+player 5 draws 11 from deck 5
+player 5 discards 13 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 20 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 8 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 8 5 5
+player 5 draws 11 from deck 5
+player 5 discards 8 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 14 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 20 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 11 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 15 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 10 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 11 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 20 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 20 5 5
+player 5 draws 10 from deck 5
+player 5 discards 20 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 9 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 15 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 15 5 5
+player 5 draws 12 from deck 5
+player 5 discards 15 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 17 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 12 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 7 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 7 5 5
+player 5 draws 12 from deck 5
+player 5 discards 7 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 16 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 16 5 5
+player 5 draws 17 from deck 5
+player 5 discards 16 to deck 6
+player 5 current hand is 5 17 5 5
+player 5 draws 10 from deck 5
+player 5 discards 17 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 11 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 11 5 5
+player 5 draws 10 from deck 5
+player 5 discards 11 to deck 6
+player 5 current hand is 5 10 5 5
+player 5 draws 18 from deck 5
+player 5 discards 10 to deck 6
+player 5 current hand is 5 18 5 5
+player 5 draws 12 from deck 5
+player 5 discards 18 to deck 6
+player 5 current hand is 5 12 5 5
+player 5 draws 9 from deck 5
+player 5 discards 12 to deck 6
+player 5 current hand is 5 9 5 5
+player 5 draws 14 from deck 5
+player 5 discards 9 to deck 6
+player 5 current hand is 5 14 5 5
+player 5 draws 18 from deck 5
+player 5 discards 14 to deck 6
+player 5 current hand is 5 18 5 5
