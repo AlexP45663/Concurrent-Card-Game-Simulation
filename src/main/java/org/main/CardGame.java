@@ -22,7 +22,7 @@ public class CardGame extends Thread{
         int cardIndex = 0;
 
         for(int i =0; i< 4;i++){
-            for (int j = 9; j < n; j++){
+            for (int j = 0; j < n; j++){
                 hands[j][i] = cards[cardIndex++];
             }
 
@@ -69,7 +69,7 @@ public class CardGame extends Thread{
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the number of players: ");
         int n = scanner.nextInt();
-        scanner.close();
+        scanner.nextLine();
         return n;
     }
      
@@ -77,10 +77,10 @@ public class CardGame extends Thread{
         
         int n = getNumberOfPlayers();
         Card[] allCards = new Card[n*8];
-
+        String packString = getPackLocation();
         try {
             //checkPack here
-            allCards = packAsArray(getPackLocation(), n);
+            allCards = packAsArray(packString, n);
 
         } catch (Exception e) {
             System.out.println(e.getMessage() + e.getStackTrace());
@@ -110,7 +110,7 @@ public class CardGame extends Thread{
         
     public static void main(String[] args) {
         CardGame currGame = new CardGame();
-
+        currGame.gameBegin();
     }
 
 

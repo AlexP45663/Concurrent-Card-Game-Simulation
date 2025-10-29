@@ -1,0 +1,1 @@
+player 1 initial hand 1 7 7 8
