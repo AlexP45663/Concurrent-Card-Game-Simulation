@@ -1,17 +1,21 @@
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Assertions;
-import org.main.Card;
 import org.main.CardDeck;
 import org.main.Player;
 import org.main.CardGame;
+import org.main.Card;
 
+import java.lang.reflect.Method;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
 
-import java.lang.reflect.Method;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Assertions;
+
+
+
+
+
 import java.util.LinkedList;
-import java.util.Random;
+
 
 public class TestCardGame {
 
