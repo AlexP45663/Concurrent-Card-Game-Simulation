@@ -86,9 +86,13 @@ public class Player extends Thread{
      * function to write the player's initial hand to file
      */
     private void writeInitialHand(){
-        //creating the player's output file
+        //creating the player's output file (and game-data directory if needed)
         String fileName = "player" + this.index + "_output.txt";
-        File outputDir = new File("game-data");
+        File outputDir = new File(System.getProperty("user.dir"), "game-data");
+        if (!outputDir.exists()) {
+            outputDir.mkdirs(); // ensure the folder exists before writing
+        }
+
         File file = new File(outputDir, fileName);
 
         //writing the player's initial hand to their output file
